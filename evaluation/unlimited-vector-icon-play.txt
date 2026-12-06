@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#FFFFFF" d="M0 0H1024V1024H0Z"/>
+  </g>
+  <g id="play-outline">
+    <path fill="#111827" fill-rule="evenodd" d="M213 128C213 95 250 75 278 93L877 476C902 492 902 532 877 548L278 931C250 949 213 929 213 896ZM299 206V818L774 512Z"/>
+  </g>
+</svg>

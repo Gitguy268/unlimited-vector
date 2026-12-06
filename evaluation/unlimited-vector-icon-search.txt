@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#FFFFFF" d="M0 0H1024V1024H0Z"/>
+  </g>
+  <g id="magnifier-handle">
+    <path fill="#111725" d="M768 708 926 866A43 43 0 0 1 866 926L708 768Z"/>
+  </g>
+  <g id="magnifier-rim">
+    <path fill="#111725" fill-rule="evenodd" d="M853 469A384 384 0 1 1 85 469 384 384 0 1 1 853 469ZM768 469A299 299 0 1 0 171 469 299 299 0 1 0 768 469Z"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.46.3
+tokenizers==0.20.3
+safetensors==0.5.3
+pillow==11.3.0
+einops==0.8.1
+addict==2.4.0
+easydict==1.13
+accelerate==1.6.0
+huggingface_hub==0.36.0
+peft==0.14.0
+cairosvg==2.8.2
+numpy==1.26.4
+scikit-image==0.25.2

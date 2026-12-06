@@ -1,0 +1,298 @@
+{
+  "base_revision": "b639846504cd82058351bd2db65da17c4a848b6c",
+  "greedy_max_new_tokens": 1536,
+  "summary": {
+    "base": {
+      "all": {
+        "renderable_vector": 1.0,
+        "ssim": 0.9503662778977233,
+        "ink_iou": 0.8993123235949757
+      },
+      "icon": {
+        "renderable_vector": 1.0,
+        "ssim": 0.9284825798074765,
+        "ink_iou": 0.8982590267757463
+      },
+      "chart": {
+        "renderable_vector": 1.0,
+        "ssim": 0.9722499759879701,
+        "ink_iou": 0.900365620414205
+      }
+    },
+    "unlimited-vector": {
+      "all": {
+        "renderable_vector": 0.8125,
+        "ssim": 0.6222050844945278,
+        "ink_iou": 0.2361215144842021
+      },
+      "icon": {
+        "renderable_vector": 0.625,
+        "ssim": 0.3719220075823838,
+        "ink_iou": 0.13594653292274153
+      },
+      "chart": {
+        "renderable_vector": 1.0,
+        "ssim": 0.8724881614066717,
+        "ink_iou": 0.3362964960456627
+      }
+    }
+  },
+  "samples": [
+    {
+      "model": "base",
+      "id": "chart-20002",
+      "family": "chart",
+      "renderable_vector": 1,
+      "ssim": 0.9411890289091676,
+      "ink_iou": 0.5463366336633664
+    },
+    {
+      "model": "base",
+      "id": "icon-land-plot",
+      "family": "icon",
+      "renderable_vector": 1,
+      "ssim": 0.8932821668486675,
+      "ink_iou": 0.8053688005456494
+    },
+    {
+      "model": "base",
+      "id": "icon-table-cells-merge",
+      "family": "icon",
+      "renderable_vector": 1,
+      "ssim": 0.9198897007021754,
+      "ink_iou": 0.906441604491394
+    },
+    {
+      "model": "base",
+      "id": "icon-folder-archive",
+      "family": "icon",
+      "renderable_vector": 1,
+      "ssim": 0.9207008151318462,
+      "ink_iou": 0.8018930222320053
+    },
+    {
+      "model": "base",
+      "id": "chart-20000",
+      "family": "chart",
+      "renderable_vector": 1,
+      "ssim": 0.9869871861116813,
+      "ink_iou": 0.9426900584795321
+    },
+    {
+      "model": "base",
+      "id": "icon-message-circle-reply",
+      "family": "icon",
+      "renderable_vector": 1,
+      "ssim": 0.9557301001933132,
+      "ink_iou": 0.9470114038537161
+    },
+    {
+      "model": "base",
+      "id": "chart-20007",
+      "family": "chart",
+      "renderable_vector": 1,
+      "ssim": 0.9504880609292048,
+      "ink_iou": 0.8829953198127926
+    },
+    {
+      "model": "base",
+      "id": "chart-20005",
+      "family": "chart",
+      "renderable_vector": 1,
+      "ssim": 0.975484369429482,
+      "ink_iou": 0.9440113394755493
+    },
+    {
+      "model": "base",
+      "id": "icon-copy-slash",
+      "family": "icon",
+      "renderable_vector": 1,
+      "ssim": 0.9396418380111582,
+      "ink_iou": 0.9251661751111503
+    },
+    {
+      "model": "base",
+      "id": "chart-20004",
+      "family": "chart",
+      "renderable_vector": 1,
+      "ssim": 0.987275584135368,
+      "ink_iou": 0.9491763760546404
+    },
+    {
+      "model": "base",
+      "id": "icon-cog",
+      "family": "icon",
+      "renderable_vector": 1,
+      "ssim": 0.9903782066768908,
+      "ink_iou": 0.9923593729416414
+    },
+    {
+      "model": "base",
+      "id": "chart-20006",
+      "family": "chart",
+      "renderable_vector": 1,
+      "ssim": 0.995444855022125,
+      "ink_iou": 0.9786531130876747
+    },
+    {
+      "model": "base",
+      "id": "icon-triangle",
+      "family": "icon",
+      "renderable_vector": 1,
+      "ssim": 0.9291757144449081,
+      "ink_iou": 0.9288984648532185
+    },
+    {
+      "model": "base",
+      "id": "chart-20001",
+      "family": "chart",
+      "renderable_vector": 1,
+      "ssim": 0.986911601936641,
+      "ink_iou": 0.9701670644391408
+    },
+    {
+      "model": "base",
+      "id": "chart-20003",
+      "family": "chart",
+      "renderable_vector": 1,
+      "ssim": 0.9542191214300922,
+      "ink_iou": 0.9888950583009439
+    },
+    {
+      "model": "base",
+      "id": "icon-drum",
+      "family": "icon",
+      "renderable_vector": 1,
+      "ssim": 0.8790620964508528,
+      "ink_iou": 0.878933370177196
+    },
+    {
+      "model": "unlimited-vector",
+      "id": "chart-20002",
+      "family": "chart",
+      "renderable_vector": 1,
+      "ssim": 0.9172720323182193,
+      "ink_iou": 0.3742580973376293
+    },
+    {
+      "model": "unlimited-vector",
+      "id": "icon-land-plot",
+      "family": "icon",
+      "renderable_vector": 0,
+      "ssim": 0.0,
+      "ink_iou": 0.0
+    },
+    {
+      "model": "unlimited-vector",
+      "id": "icon-table-cells-merge",
+      "family": "icon",
+      "renderable_vector": 0,
+      "ssim": 0.0,
+      "ink_iou": 0.0
+    },
+    {
+      "model": "unlimited-vector",
+      "id": "icon-folder-archive",
+      "family": "icon",
+      "renderable_vector": 1,
+      "ssim": 0.6354587342781074,
+      "ink_iou": 0.2773795218165997
+    },
+    {
+      "model": "unlimited-vector",
+      "id": "chart-20000",
+      "family": "chart",
+      "renderable_vector": 1,
+      "ssim": 0.9107309173646702,
+      "ink_iou": 0.3734356075898264
+    },
+    {
+      "model": "unlimited-vector",
+      "id": "icon-message-circle-reply",
+      "family": "icon",
+      "renderable_vector": 0,
+      "ssim": 0.0,
+      "ink_iou": 0.0
+    },
+    {
+      "model": "unlimited-vector",
+      "id": "chart-20007",
+      "family": "chart",
+      "renderable_vector": 1,
+      "ssim": 0.9165355249400856,
+      "ink_iou": 0.529757531227039
+    },
+    {
+      "model": "unlimited-vector",
+      "id": "chart-20005",
+      "family": "chart",
+      "renderable_vector": 1,
+      "ssim": 0.9095180361189933,
+      "ink_iou": 0.5269820119920053
+    },
+    {
+      "model": "unlimited-vector",
+      "id": "icon-copy-slash",
+      "family": "icon",
+      "renderable_vector": 1,
+      "ssim": 0.569526850923492,
+      "ink_iou": 0.12698597225451447
+    },
+    {
+      "model": "unlimited-vector",
+      "id": "chart-20004",
+      "family": "chart",
+      "renderable_vector": 1,
+      "ssim": 0.8688598787938026,
+      "ink_iou": 0.24148906725712704
+    },
+    {
+      "model": "unlimited-vector",
+      "id": "icon-cog",
+      "family": "icon",
+      "renderable_vector": 1,
+      "ssim": 0.6679411111784178,
+      "ink_iou": 0.5098704173062507
+    },
+    {
+      "model": "unlimited-vector",
+      "id": "chart-20006",
+      "family": "chart",
+      "renderable_vector": 1,
+      "ssim": 0.909383207521349,
+      "ink_iou": 0.288144072036018
+    },
+    {
+      "model": "unlimited-vector",
+      "id": "icon-triangle",
+      "family": "icon",
+      "renderable_vector": 1,
+      "ssim": 0.6190886967290908,
+      "ink_iou": 0.04656851215955595
+    },
+    {
+      "model": "unlimited-vector",
+      "id": "chart-20001",
+      "family": "chart",
+      "renderable_vector": 1,
+      "ssim": 0.8247881613558131,
+      "ink_iou": 0.28079197737207506
+    },
+    {
+      "model": "unlimited-vector",
+      "id": "chart-20003",
+      "family": "chart",
+      "renderable_vector": 1,
+      "ssim": 0.722817532840441,
+      "ink_iou": 0.07551360355358135
+    },
+    {
+      "model": "unlimited-vector",
+      "id": "icon-drum",
+      "family": "icon",
+      "renderable_vector": 1,
+      "ssim": 0.48336066754996226,
+      "ink_iou": 0.1267678398450113
+    }
+  ]
+}

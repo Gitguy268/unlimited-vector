@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#ffffff" d="M0 0H1024V1024H0Z"/>
+  </g>
+  <g id="bar-chart">
+    <path fill="#992e5b" d="M88 384H168V896H88ZM240 736H320V896H240ZM392 640H472V896H392ZM544 240H624V896H544ZM696 448H776V896H696ZM856 208H936V896H856Z"/>
+  </g>
+  <g id="chart-axes">
+    <path fill="#111827" d="M56 64H72V888H960V904H56Z"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#ffffff" d="M0 0H1024V1024H0Z"/>
+  </g>
+  <g id="chart-axes">
+    <path fill="#151c2d" d="M56 64H72V888H960V904H56Z"/>
+  </g>
+  <g id="trend-line">
+    <path fill="#4e6e20" d="M130 530 512 496 516 496 890 660 878 686 510 524 134 558Z"/>
+  </g>
+  <g id="data-points" fill="#4e6e20">
+    <path d="M160 544A32 32 0 1 1 96 544 32 32 0 1 1 160 544Z"/>
+    <path d="M544 512A32 32 0 1 1 480 512 32 32 0 1 1 544 512Z"/>
+    <path d="M928 672A32 32 0 1 1 864 672 32 32 0 1 1 928 672Z"/>
+  </g>
+</svg>

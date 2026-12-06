@@ -1,0 +1,618 @@
+{
+  "summary": {
+    "base": {
+      "all": {
+        "ssim": 0.9720588777867896,
+        "ink_iou": 0.9353154331072295,
+        "renderable_vector": 1.0
+      },
+      "icon": {
+        "ssim": 0.9623875517702178,
+        "ink_iou": 0.9383818164650137,
+        "renderable_vector": 1.0
+      },
+      "chart": {
+        "ssim": 0.9817302038033613,
+        "ink_iou": 0.9322490497494453,
+        "renderable_vector": 1.0
+      }
+    },
+    "unlimited-vector": {
+      "all": {
+        "ssim": 0.9811928131207266,
+        "ink_iou": 0.9691909082325069,
+        "renderable_vector": 1.0
+      },
+      "icon": {
+        "ssim": 0.9623875517702178,
+        "ink_iou": 0.9383818164650137,
+        "renderable_vector": 1.0
+      },
+      "chart": {
+        "ssim": 0.9999980744712352,
+        "ink_iou": 1.0,
+        "renderable_vector": 1.0
+      }
+    }
+  },
+  "samples": [
+    {
+      "id": "icon-database",
+      "family": "icon",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9740463205075353,
+      "ink_iou": 0.9770809721697519
+    },
+    {
+      "id": "icon-database",
+      "family": "icon",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9740463205075353,
+      "ink_iou": 0.9770809721697519
+    },
+    {
+      "id": "icon-list-restart",
+      "family": "icon",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9026425163160575,
+      "ink_iou": 0.8300628161654344
+    },
+    {
+      "id": "icon-list-restart",
+      "family": "icon",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9026425163160575,
+      "ink_iou": 0.8300628161654344
+    },
+    {
+      "id": "icon-arrow-big-left",
+      "family": "icon",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9458251167892989,
+      "ink_iou": 0.8720203027281791
+    },
+    {
+      "id": "icon-arrow-big-left",
+      "family": "icon",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9458251167892989,
+      "ink_iou": 0.8720203027281791
+    },
+    {
+      "id": "icon-filter-x",
+      "family": "icon",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9835484558232426,
+      "ink_iou": 0.977377461248429
+    },
+    {
+      "id": "icon-filter-x",
+      "family": "icon",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9835484558232426,
+      "ink_iou": 0.977377461248429
+    },
+    {
+      "id": "icon-stamp",
+      "family": "icon",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9947718669766948,
+      "ink_iou": 0.9950746914916648
+    },
+    {
+      "id": "icon-stamp",
+      "family": "icon",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9947718669766948,
+      "ink_iou": 0.9950746914916648
+    },
+    {
+      "id": "icon-flame-kindling",
+      "family": "icon",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9837497126327722,
+      "ink_iou": 0.9792655508368724
+    },
+    {
+      "id": "icon-flame-kindling",
+      "family": "icon",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9837497126327722,
+      "ink_iou": 0.9792655508368724
+    },
+    {
+      "id": "icon-circle-user",
+      "family": "icon",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.892234524713536,
+      "ink_iou": 0.7954256131715183
+    },
+    {
+      "id": "icon-circle-user",
+      "family": "icon",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.892234524713536,
+      "ink_iou": 0.7954256131715183
+    },
+    {
+      "id": "icon-play",
+      "family": "icon",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.997737251761217,
+      "ink_iou": 0.9949126674580295
+    },
+    {
+      "id": "icon-play",
+      "family": "icon",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.997737251761217,
+      "ink_iou": 0.9949126674580295
+    },
+    {
+      "id": "icon-square-arrow-left",
+      "family": "icon",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.8952919599831016,
+      "ink_iou": 0.869248729570114
+    },
+    {
+      "id": "icon-square-arrow-left",
+      "family": "icon",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.8952919599831016,
+      "ink_iou": 0.869248729570114
+    },
+    {
+      "id": "icon-radio-tower",
+      "family": "icon",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9645363488155825,
+      "ink_iou": 0.961988569354985
+    },
+    {
+      "id": "icon-radio-tower",
+      "family": "icon",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9645363488155825,
+      "ink_iou": 0.961988569354985
+    },
+    {
+      "id": "icon-monitor-x",
+      "family": "icon",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9960792473050867,
+      "ink_iou": 0.9959574369220762
+    },
+    {
+      "id": "icon-monitor-x",
+      "family": "icon",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9960792473050867,
+      "ink_iou": 0.9959574369220762
+    },
+    {
+      "id": "icon-search",
+      "family": "icon",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9290380513456725,
+      "ink_iou": 0.8943273661152655
+    },
+    {
+      "id": "icon-search",
+      "family": "icon",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9290380513456725,
+      "ink_iou": 0.8943273661152655
+    },
+    {
+      "id": "icon-chevrons-left-right-ellipsis",
+      "family": "icon",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.951643934415212,
+      "ink_iou": 0.8955147153322195
+    },
+    {
+      "id": "icon-chevrons-left-right-ellipsis",
+      "family": "icon",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.951643934415212,
+      "ink_iou": 0.8955147153322195
+    },
+    {
+      "id": "icon-cloud",
+      "family": "icon",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9967591239942019,
+      "ink_iou": 0.9915670039865072
+    },
+    {
+      "id": "icon-cloud",
+      "family": "icon",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9967591239942019,
+      "ink_iou": 0.9915670039865072
+    },
+    {
+      "id": "icon-user",
+      "family": "icon",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9946803950822966,
+      "ink_iou": 0.9894329896907217
+    },
+    {
+      "id": "icon-user",
+      "family": "icon",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9946803950822966,
+      "ink_iou": 0.9894329896907217
+    },
+    {
+      "id": "icon-file-spreadsheet",
+      "family": "icon",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.995616001861977,
+      "ink_iou": 0.994852177198451
+    },
+    {
+      "id": "icon-file-spreadsheet",
+      "family": "icon",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.995616001861977,
+      "ink_iou": 0.994852177198451
+    },
+    {
+      "id": "chart-60000",
+      "family": "chart",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.984002312340606,
+      "ink_iou": 0.9277027027027027
+    },
+    {
+      "id": "chart-60000",
+      "family": "chart",
+      "model": "unlimited-vector",
+      "used_chart_head": true,
+      "renderable_vector": 1,
+      "ssim": 1.0,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60001",
+      "family": "chart",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9947620630415468,
+      "ink_iou": 0.9872692552514322
+    },
+    {
+      "id": "chart-60001",
+      "family": "chart",
+      "model": "unlimited-vector",
+      "used_chart_head": true,
+      "renderable_vector": 1,
+      "ssim": 1.0,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60002",
+      "family": "chart",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.968734244659965,
+      "ink_iou": 0.8781076066790352
+    },
+    {
+      "id": "chart-60002",
+      "family": "chart",
+      "model": "unlimited-vector",
+      "used_chart_head": true,
+      "renderable_vector": 1,
+      "ssim": 1.0,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60003",
+      "family": "chart",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9688650658438016,
+      "ink_iou": 0.8988566402814424
+    },
+    {
+      "id": "chart-60003",
+      "family": "chart",
+      "model": "unlimited-vector",
+      "used_chart_head": true,
+      "renderable_vector": 1,
+      "ssim": 1.0,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60004",
+      "family": "chart",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9717233853998667,
+      "ink_iou": 0.8641277641277642
+    },
+    {
+      "id": "chart-60004",
+      "family": "chart",
+      "model": "unlimited-vector",
+      "used_chart_head": true,
+      "renderable_vector": 1,
+      "ssim": 1.0,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60005",
+      "family": "chart",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9952740908176706,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60005",
+      "family": "chart",
+      "model": "unlimited-vector",
+      "used_chart_head": true,
+      "renderable_vector": 1,
+      "ssim": 1.0,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60006",
+      "family": "chart",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9867071076419887,
+      "ink_iou": 0.9443150046598322
+    },
+    {
+      "id": "chart-60006",
+      "family": "chart",
+      "model": "unlimited-vector",
+      "used_chart_head": true,
+      "renderable_vector": 1,
+      "ssim": 1.0,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60007",
+      "family": "chart",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9886245298349966,
+      "ink_iou": 0.9919093851132686
+    },
+    {
+      "id": "chart-60007",
+      "family": "chart",
+      "model": "unlimited-vector",
+      "used_chart_head": true,
+      "renderable_vector": 1,
+      "ssim": 1.0,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60008",
+      "family": "chart",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9842231304077091,
+      "ink_iou": 0.9138486312399355
+    },
+    {
+      "id": "chart-60008",
+      "family": "chart",
+      "model": "unlimited-vector",
+      "used_chart_head": true,
+      "renderable_vector": 1,
+      "ssim": 1.0,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60009",
+      "family": "chart",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.984619399554227,
+      "ink_iou": 0.9487554904831625
+    },
+    {
+      "id": "chart-60009",
+      "family": "chart",
+      "model": "unlimited-vector",
+      "used_chart_head": true,
+      "renderable_vector": 1,
+      "ssim": 1.0,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60010",
+      "family": "chart",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9762534774202676,
+      "ink_iou": 0.8953267075491648
+    },
+    {
+      "id": "chart-60010",
+      "family": "chart",
+      "model": "unlimited-vector",
+      "used_chart_head": true,
+      "renderable_vector": 1,
+      "ssim": 1.0,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60011",
+      "family": "chart",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9854858798444371,
+      "ink_iou": 0.9619771863117871
+    },
+    {
+      "id": "chart-60011",
+      "family": "chart",
+      "model": "unlimited-vector",
+      "used_chart_head": true,
+      "renderable_vector": 1,
+      "ssim": 1.0,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60012",
+      "family": "chart",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9896385649184504,
+      "ink_iou": 0.9484188698807673
+    },
+    {
+      "id": "chart-60012",
+      "family": "chart",
+      "model": "unlimited-vector",
+      "used_chart_head": true,
+      "renderable_vector": 1,
+      "ssim": 1.0,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60013",
+      "family": "chart",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.999969191539764,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60013",
+      "family": "chart",
+      "model": "unlimited-vector",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.999969191539764,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60014",
+      "family": "chart",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9568737871175088,
+      "ink_iou": 0.8313485113835376
+    },
+    {
+      "id": "chart-60014",
+      "family": "chart",
+      "model": "unlimited-vector",
+      "used_chart_head": true,
+      "renderable_vector": 1,
+      "ssim": 1.0,
+      "ink_iou": 1.0
+    },
+    {
+      "id": "chart-60015",
+      "family": "chart",
+      "model": "base",
+      "used_chart_head": false,
+      "renderable_vector": 1,
+      "ssim": 0.9719270304709745,
+      "ink_iou": 0.9240210403272939
+    },
+    {
+      "id": "chart-60015",
+      "family": "chart",
+      "model": "unlimited-vector",
+      "used_chart_head": true,
+      "renderable_vector": 1,
+      "ssim": 1.0,
+      "ink_iou": 1.0
+    }
+  ],
+  "greedy_max_new_tokens": 1536,
+  "base_revision": "b639846504cd82058351bd2db65da17c4a848b6c"
+}

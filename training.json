@@ -1,0 +1,14 @@
+{
+  "train_images": 752,
+  "chart_images": 632,
+  "icon_images": 120,
+  "optimizer_steps": 480,
+  "seed": 46013,
+  "validation_layout_accuracy": 1.0,
+  "validation_y_mae_128px": [
+    0.05594062805175781,
+    0.0003170967102050781
+  ],
+  "base_revision": "b639846504cd82058351bd2db65da17c4a848b6c",
+  "trainable_parameters": 60587
+}

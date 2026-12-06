@@ -1,0 +1,84 @@
+{
+  "corpus": "Observable Plot",
+  "revision": "2245188895e95ef2043f0ad12c2f900d6e48ef1a",
+  "greedy_max_new_tokens": 4096,
+  "preprocessing": "Use light theme and explicit SVG viewport, render at native size, pad to 512 by 512 on white, score against 256-pixel input.",
+  "summary": {
+    "base": {
+      "ink_iou": 0.7633395921611085,
+      "ssim": 0.8747875028852964,
+      "renderable_vector": 1.0
+    },
+    "unlimited-vector": {
+      "ink_iou": 0.7633395921611085,
+      "ssim": 0.8747875028852964,
+      "renderable_vector": 1.0
+    }
+  },
+  "samples": [
+    {
+      "name": "autoBar.svg",
+      "source": "https://github.com/observablehq/plot/blob/2245188895e95ef2043f0ad12c2f900d6e48ef1a/test/output/autoBar.svg",
+      "sha256": "cfab9932ec902ad4608a612b3e82a06180d6e67c926a17cac799b78dc2e51b17",
+      "used_chart_head": false,
+      "base": {
+        "renderable_vector": true,
+        "ink_iou": 0.6915555019013702,
+        "ssim": 0.7102143771196602
+      },
+      "unlimited-vector": {
+        "renderable_vector": true,
+        "ink_iou": 0.6915555019013702,
+        "ssim": 0.7102143771196602
+      }
+    },
+    {
+      "name": "autoHeatmap.svg",
+      "source": "https://github.com/observablehq/plot/blob/2245188895e95ef2043f0ad12c2f900d6e48ef1a/test/output/autoHeatmap.svg",
+      "sha256": "c9a616dc97cfcfcddf2f7df9556f2c76a177d26748ffa82ef4dbed7c27b9978c",
+      "used_chart_head": false,
+      "base": {
+        "renderable_vector": true,
+        "ink_iou": 0.9065684592876602,
+        "ssim": 0.8671510253474142
+      },
+      "unlimited-vector": {
+        "renderable_vector": true,
+        "ink_iou": 0.9065684592876602,
+        "ssim": 0.8671510253474142
+      }
+    },
+    {
+      "name": "autoLineMeanColor.svg",
+      "source": "https://github.com/observablehq/plot/blob/2245188895e95ef2043f0ad12c2f900d6e48ef1a/test/output/autoLineMeanColor.svg",
+      "sha256": "d94e0f60736c96584d1ab3567285e422769e4dbbb50f83b70d4999e8e4d7f38a",
+      "used_chart_head": false,
+      "base": {
+        "renderable_vector": true,
+        "ink_iou": 0.5448570489648373,
+        "ssim": 0.926837662892054
+      },
+      "unlimited-vector": {
+        "renderable_vector": true,
+        "ink_iou": 0.5448570489648373,
+        "ssim": 0.926837662892054
+      }
+    },
+    {
+      "name": "boxplot.svg",
+      "source": "https://github.com/observablehq/plot/blob/2245188895e95ef2043f0ad12c2f900d6e48ef1a/test/output/boxplot.svg",
+      "sha256": "b53587d8d9586925d40234494e74f07d48691d926685ab01c9fc92fa3745f88c",
+      "used_chart_head": false,
+      "base": {
+        "renderable_vector": true,
+        "ink_iou": 0.910377358490566,
+        "ssim": 0.9949469461820574
+      },
+      "unlimited-vector": {
+        "renderable_vector": true,
+        "ink_iou": 0.910377358490566,
+        "ssim": 0.9949469461820574
+      }
+    }
+  ]
+}

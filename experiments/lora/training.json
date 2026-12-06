@@ -1,0 +1,29 @@
+{
+  "base": "baidu/Unlimited-SVG",
+  "revision": "b639846504cd82058351bd2db65da17c4a848b6c",
+  "base_validation_loss": 2.1532442569732666,
+  "validation": [
+    {
+      "examples": 60,
+      "mean_validation_loss": 0.6825113631784916
+    },
+    {
+      "examples": 120,
+      "mean_validation_loss": 0.5523953922092915
+    },
+    {
+      "examples": 180,
+      "mean_validation_loss": 0.484260655939579
+    },
+    {
+      "examples": 240,
+      "mean_validation_loss": 0.44020507019013166
+    }
+  ],
+  "selected": {
+    "examples": 240,
+    "mean_validation_loss": 0.44020507019013166
+  },
+  "train_examples": 240,
+  "seed": 73141
+}

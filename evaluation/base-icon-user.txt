@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#FFFFFF" d="M0 0H1024V1024H0Z"/>
+  </g>
+  <g id="head">
+    <path fill="#111725" fill-rule="evenodd" d="M512 85A213 213 0 1 1 512 512 213 213 0 1 1 512 85ZM512 171A128 128 0 1 0 512 427 128 128 0 1 0 512 171Z"/>
+  </g>
+  <g id="shoulders">
+    <path fill="#111725" d="M171 896V811A213 213 0 0 1 384 597H640A213 213 0 0 1 853 811V896A43 43 0 0 1 768 896V811A128 128 0 0 0 640 683H384A128 128 0 0 0 256 811V896A43 43 0 0 1 171 896Z"/>
+  </g>
+</svg>

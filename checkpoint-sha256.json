@@ -1,0 +1,23 @@
+{
+  "LICENSE": "574897fbc28338fab9e68c92e2ee17b5a011e0e7dca3dab94974a1db80863c56",
+  "config.json": "e9039f6e8262e0dacac179c85435bae87ee46861e9633520ca89af96ec736420",
+  "configuration_deepseek_v2.py": "6ab21f29a4722e26fa28c8e0d4277591689a598df17cf6c712330e8f62b3fc7c",
+  "conversation.py": "ec7b6ce89bcda643de1f43269ffa66a7b2e65dc3ed30e427958f776546b4ba03",
+  "deepencoder.py": "0ae2fb6d1e5ae8cf100fc32f854830acd08c821a0a1f23a94a76588c222ddcf2",
+  "generation_config.json": "bc5d3d8f733a2ed75808cc1a4cc02e7b91f4dd02524657f59e037a6a76c8720c",
+  "model-00001-of-00007.safetensors": "08ec71d31ac903ed3688cb39550f7d0eea639df4d66ed3c35ba96a977d65a6b0",
+  "model-00002-of-00007.safetensors": "c8cf720fd1258701e51ae071fa8968ea3f33237f6ee7febd04ce6bc17405addd",
+  "model-00003-of-00007.safetensors": "7f1b55e4af20a1acad6c3c60dfb0661a2dbfaff309d031728ab5c8ef7c944125",
+  "model-00004-of-00007.safetensors": "8c3c7091ef93777caaaafec0ea5417e4458ad52426f1610b6e1721f91f895b0e",
+  "model-00005-of-00007.safetensors": "c11d6c54bea73a888b43558d539b98b7a75223ec0d2e769f7427a80a39d69cae",
+  "model-00006-of-00007.safetensors": "10d321a3e18a2aa424f4c6e994b7fb876deda248a5679e05ff2d889d0f4b0d5f",
+  "model-00007-of-00007.safetensors": "f5d0d2d4eb01c929909e5826e5c115c3c4a441c3d8ee71e907d44c1d4ab74707",
+  "model.safetensors.index.json": "2021fc1254e696a3d182d2bdaa4548947e9d6b7695e714933ff98675006b949e",
+  "modeling_deepseekv2.py": "fb290a754c1d7723114597a1b8f3401f5c10e07e0d8cfe590a91b707dd576597",
+  "modeling_unlimited_vector.py": "a19011862d0c8f31ac568a8e4b55342ebd20736f48d72f9cf18b510a553c944d",
+  "modeling_unlimitedsvg.py": "70441ac5ab818a2f0f20b310f82b928939e26dc32d0d2c3a4d1a7c1b8b3f2911",
+  "processor_config.json": "0fe7ba9aa6b967a90e4af40d43c8030cbdd3dbcfbb387b8907625d5e54f0dbbe",
+  "special_tokens_map.json": "9e89493d7938e7710c524dbaff613c3648f0a018262417af78505128004e5cb4",
+  "tokenizer.json": "1c48b414abc79b697aeda45882188988393557ac349850e684fa1cd5c47304ad",
+  "tokenizer_config.json": "cb83ce30fa47755e19dfd10a7a94ce545bfc8a246d33263b3621af6cbf722177"
+}

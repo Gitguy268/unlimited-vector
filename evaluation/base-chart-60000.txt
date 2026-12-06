@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#ffffff" d="M0 0H1024V1024H0Z"/>
+  </g>
+  <g id="chart-axes">
+    <path fill="#151c2d" d="M56 64H72V888H960V904H56Z"/>
+  </g>
+  <g id="trend-line">
+    <path fill="#50751f" d="M115 377 139 361 393 751 633 625 889 545 897 569 641 651 381 781Z"/>
+  </g>
+  <g id="data-points" fill="#50751f">
+    <circle cx="128" cy="368" r="32"/>
+    <circle cx="384" cy="768" r="32"/>
+    <circle cx="640" cy="640" r="32"/>
+    <circle cx="896" cy="560" r="32"/>
+  </g>
+</svg>
