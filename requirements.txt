@@ -4,7 +4,7 @@ transformers==4.46.3
 tokenizers==0.20.3
 safetensors==0.5.3
 pillow==13.0.0
-einops==0.8.1
+einops==0.8.2
 addict==2.4.0
 easydict==1.13
 accelerate==1.6.0
