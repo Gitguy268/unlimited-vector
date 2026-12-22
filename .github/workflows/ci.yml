@@ -17,6 +17,8 @@ jobs:
           python-version: "3.12"
       - name: Compile every Python file
         run: python -m compileall -q .
+      - name: requirements.txt can be installed
+        run: pip install -q uv && uv pip compile -q --no-header requirements.txt -o /dev/null
       - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:
