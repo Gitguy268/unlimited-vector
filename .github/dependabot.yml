@@ -8,3 +8,7 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    # These versions only work as a set, so update them together.
+    groups:
+      python:
+        patterns: ["*"]
