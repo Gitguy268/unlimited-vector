@@ -1,7 +1,7 @@
 torch==2.16.0
 torchvision==0.29.2
 transformers==5.27.1
-tokenizers==1.0.0
+tokenizers==1.0.1
 safetensors==0.8.0
 pillow==13.0.0
 einops==0.8.2
@@ -11,5 +11,5 @@ accelerate==1.16.0
 huggingface_hub==2.8.0
 peft==0.22.0
 cairosvg==2.9.1
-numpy==2.5.5
+numpy==2.6.0
 scikit-image==0.26.0
